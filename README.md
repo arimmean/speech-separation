@@ -18,8 +18,8 @@ See the task assignment [here](https://github.com/markovka17/dla/tree/2025/proje
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/rerum-nn/speech-separation.git
-   cd asr-rnn-t
+   git clone https://github.com/arimmean/speech-separation.git
+   cd speech-separation
    ```
 
 2. Create conda environment (strongly recommended):
